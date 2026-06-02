@@ -1,0 +1,6 @@
+{
+  "name": "Public Speaking Organization",
+  "description": "Website resmi organisasi intra kampus Public Speaking Organization. Mewadahi pengembangan kepercayaan diri, kepemimpinan, dan komunikasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
